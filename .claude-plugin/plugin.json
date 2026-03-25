@@ -1,0 +1,7 @@
+{
+  "name": "bit-skills",
+  "version": "0.1.0",
+  "description": "Claude Code skills for bit issue session coordination and relay sync",
+  "author": "bit-vcs",
+  "homepage": "https://github.com/bit-vcs/bit-claude-plugin"
+}

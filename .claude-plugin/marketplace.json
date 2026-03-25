@@ -1,0 +1,10 @@
+{
+  "plugins": [
+    {
+      "name": "bit-skills",
+      "version": "0.1.0",
+      "description": "Session coordination and relay sync skills for bit CLI",
+      "path": "."
+    }
+  ]
+}
