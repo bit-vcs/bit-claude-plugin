@@ -1,10 +1,14 @@
 {
+  "name": "bit-vcs-plugins",
+  "owner": {
+    "name": "bit-vcs"
+  },
   "plugins": [
     {
       "name": "bit-skills",
-      "version": "0.1.0",
+      "source": ".",
       "description": "Session coordination and relay sync skills for bit CLI",
-      "path": "."
+      "version": "0.1.0"
     }
   ]
 }
